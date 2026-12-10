@@ -21,7 +21,7 @@ import java.util.List;
  * Activated when {@code ai.provider=minimax} is set in application.yml.
  * </p>
  *
- * @see <a href="https://platform.minimax.io/docs/api-reference/text-chat-openai.md">MiniMax API docs</a>
+ * @see <a href="https://platform.minimax.io/docs/api-reference/text-openai-api">MiniMax API docs</a>
  */
 @Configuration
 @ConditionalOnProperty(name = "ai.provider", havingValue = "minimax")
@@ -45,6 +45,8 @@ public class MiniMaxChatModelConfig {
                 .apiKey(apiKey)
                 .modelName(modelName)
                 .baseUrl(baseUrl)
+                .returnThinking(true)
+                .sendThinking(true)
                 .temperature(0.7)
                 .listeners(List.of(chatModelListener))
                 .build();
@@ -57,6 +59,8 @@ public class MiniMaxChatModelConfig {
                 .apiKey(apiKey)
                 .modelName(modelName)
                 .baseUrl(baseUrl)
+                .returnThinking(true)
+                .sendThinking(true)
                 .temperature(0.7)
                 .build();
     }

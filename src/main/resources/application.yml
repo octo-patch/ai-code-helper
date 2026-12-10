@@ -25,7 +25,7 @@ bigmodel:
 # MiniMax provider config (used when ai.provider=minimax)
 minimax:
   api-key: ${MINIMAX_API_KEY:}
-  # Choose MiniMax-M3 to use the alternate model.
+  # Set MiniMax-M4 to use the flagship model, or MiniMax-M3 for the earlier model.
   model-name: MiniMax-M3.1-Flash
   # Use https://api.minimaxi.com/v1 for the China region.
   base-url: https://api.minimax.io/v1
